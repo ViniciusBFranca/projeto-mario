@@ -104,3 +104,36 @@ textarea {
     z-index: 3;
     background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
 }
+
+@media (max-width: 768px) {
+
+    body {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .caixa-principal {
+        width: 100%;
+    }
+
+    .logo-mario {
+        width: 200px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .imagem-mario-luigi {
+        width: 100%;
+        height: auto;
+        max-width: 300px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
